@@ -24,5 +24,32 @@
     "time": "2026-12-30T22:00:40.7984274+07:00"
    }
   ]
+ },
+ {
+  "id": "dr-phuong",
+  "name": "Dr.Phuong",
+  "note": "",
+  "image": true,
+  "sheets": 0,
+  "elements": 6901,
+  "size": 10066240,
+  "updated": "2026-12-31T12:36:05.897Z",
+  "files": [
+   {
+    "name": "Dr.Phuong House_ARC_TKKTTC_OP03_R26",
+    "elements": 3302,
+    "time": "2026-12-30T23:00:50+07:00"
+   },
+   {
+    "name": "Dr.Phuong House_EL_R26",
+    "elements": 2899,
+    "time": "2026-12-30T22:57:25+07:00"
+   },
+   {
+    "name": "Dr.Phuong House_MEP_R26_V6",
+    "elements": 700,
+    "time": "2026-12-30T22:58:12+07:00"
+   }
+  ]
  }
 ]
